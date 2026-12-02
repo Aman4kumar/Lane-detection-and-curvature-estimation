@@ -1,0 +1,4 @@
+data/
+__pycache__/
+*.pyc
+results/project_video_output.mp4

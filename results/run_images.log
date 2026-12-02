@@ -1,0 +1,9 @@
+camera calibration: 17 chessboards, RMS reprojection error 1.003 px
+{'image': 'straight_lines1.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 23334.0, 'curvature_left_m': 11759.0, 'curvature_right_m': 34910.0, 'offset_m': 0.008, 'lane_width_m': 3.732}
+{'image': 'straight_lines2.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 7513.0, 'curvature_left_m': 6111.0, 'curvature_right_m': 8915.0, 'offset_m': -0.016, 'lane_width_m': 3.711}
+{'image': 'test1.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 882.0, 'curvature_left_m': 960.0, 'curvature_right_m': 805.0, 'offset_m': -0.142, 'lane_width_m': 3.777}
+{'image': 'test2.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 431.0, 'curvature_left_m': 491.0, 'curvature_right_m': 371.0, 'offset_m': -0.262, 'lane_width_m': 3.607}
+{'image': 'test3.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 667.0, 'curvature_left_m': 727.0, 'curvature_right_m': 607.0, 'offset_m': -0.135, 'lane_width_m': 3.799}
+{'image': 'test4.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 718.0, 'curvature_left_m': 1078.0, 'curvature_right_m': 357.0, 'offset_m': -0.325, 'lane_width_m': 3.912}
+{'image': 'test5.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 650.0, 'curvature_left_m': 792.0, 'curvature_right_m': 508.0, 'offset_m': -0.005, 'lane_width_m': 4.124}
+{'image': 'test6.jpg', 'detected': True, 'passed_sanity_check': np.True_, 'curvature_m': 900.0, 'curvature_left_m': 966.0, 'curvature_right_m': 835.0, 'offset_m': -0.248, 'lane_width_m': 3.871}

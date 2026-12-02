@@ -1,0 +1,9 @@
+image,detected,passed_sanity_check,curvature_m,curvature_left_m,curvature_right_m,offset_m,lane_width_m
+straight_lines1.jpg,True,True,23334.0,11759.0,34910.0,0.008,3.732
+straight_lines2.jpg,True,True,7513.0,6111.0,8915.0,-0.016,3.711
+test1.jpg,True,True,882.0,960.0,805.0,-0.142,3.777
+test2.jpg,True,True,431.0,491.0,371.0,-0.262,3.607
+test3.jpg,True,True,667.0,727.0,607.0,-0.135,3.799
+test4.jpg,True,True,718.0,1078.0,357.0,-0.325,3.912
+test5.jpg,True,True,650.0,792.0,508.0,-0.005,4.124
+test6.jpg,True,True,900.0,966.0,835.0,-0.248,3.871
